@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Rotating Ball on Hover</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center; 
+      align-items: center;     
+      background: #e5c3c3;
+      overflow: hidden;
+    }
+    .circle {
+      width: 200px; 
+      height: 200px;
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .ball {
+      width: 60px;
+      height: 60px;
+      background: red;
+      border-radius: 50%;
+      position: absolute; 
+      cursor: pointer;
+      transform: translateX(100px); 
+    }
+
+ 
+    .circle:hover {
+      animation: rotateCircle 2s linear infinite;
+    }
+
+    @keyframes rotateCircle {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(380deg); }
+    }
+  </style>
+</head>
+<body>
+  <div class="circle">
+    <div class="ball"></div>
+  </div>
+</body>
+</html>
